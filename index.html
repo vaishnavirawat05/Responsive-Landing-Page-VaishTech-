@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NovaTech</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2 class="logo">NovaTech</h2>
+
+  <nav id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <h1>Build Your Future with Tech</h1>
+  <p>Modern solutions for modern problems</p>
+  <button onclick="handleStart()">Get Started</button>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="card"> Fast Performance</div>
+  <div class="card"> Secure</div>
+  <div class="card"> Global Access</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <h2>About Us</h2>
+  <p>We provide innovative tech solutions to help businesses grow.</p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2>Contact</h2>
+  <input type="text" id="name" placeholder="Your Name">
+  <input type="email" id="email" placeholder="Email">
+  <button onclick="submitForm()">Send</button>
+</section>
+
+<footer>
+  <p>© 2026 VaishTech</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
